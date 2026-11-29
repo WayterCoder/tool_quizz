@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 250px;
+            font-family: sans-serif;
+            padding: 12px;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        h3 {
+            margin: 0 0 8px 0;
+            color: #1a73e8;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            background: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        button:hover {
+            background: #1557b0;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>AI Quiz Solver</h3>
+    <button id="btn-snip">📸 Khoanh vùng chụp câu hỏi</button>
+    <div>• <b>Phím tắt:</b> <code>Alt + S</code> (bấm ESC để hủy).</div>
+    <div>• <b>Cách thường:</b> Bôi đen chữ -> Chuột phải -> Giải với AI.</div>
+    <script>
+        document.getElementById("btn-snip").onclick = () => {
+            chrome.runtime.sendMessage({ action: "startSnipFromPopup" });
+            window.close();
+        };
+    </script>
+</body>
+
+</html>
