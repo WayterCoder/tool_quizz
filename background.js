@@ -1,4 +1,4 @@
-const API_KEY = ""; // Dán mã API của bạn vào đây
+const API_KEY = ""; // Paste your API key here
 
 chrome.runtime.onInstalled.addListener(() => {
     chrome.contextMenus.create({
